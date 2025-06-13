@@ -1,3 +1,3 @@
 Welcome to the VoltageCalc wiki!
 
-I managed to brake my first "program". The codes all there I just need to reconstruct it again or better yet role it back to an earlier version but this has so far eluded me.
+I converted it back to its original state without even the first improvement I was able to make to it. I do not know how to use GitHub so I kept a back-up copy.
